@@ -2,9 +2,9 @@ Here's the format to [submit a csv or spreadsheet](http://everypublicmeeting.com
 
 id | venue | schedule | start | end | title | body
 -- | -- | -- | -- | -- | -- | --
-1 | City Hall Chambers | Audit Committee, San Diego City Council | 2018-01-08T17:00:00 | 2018-01-08T18:00:00 | Audit Meeting | This meeting happens about once a month all year round.
-2 | City Hall Chambers | Regular Council Meetings | 2018-01-08T22:00:00 | 2018-01-08T23:00:00 | City Council Meeting | This meeting happens about twice per week all year round.
-3 | City Hall Chambers | Regular Council Meetings | 2018-01-09T18:00:00 | 2018-01-09T19:00:00 | City Council Meeting | This meeting happens about twice per week all year round.
+1 | City Hall Chambers | Audit Committee, San Diego City Council | 2018-01-08T17:00:00 | 2018-01-08T18:00:00 | Audit Meeting on 1/8 | This meeting happens about once a month all year round.
+2 | City Hall Chambers | Regular Council Meetings | 2018-01-08T22:00:00 | 2018-01-08T23:00:00 | City Council Meeting on 1/8 | This meeting happens about twice per week all year round.
+3 | City Hall Chambers | Regular Council Meetings | 2018-01-09T18:00:00 | 2018-01-09T19:00:00 | City Council Meeting on 1/9 | This meeting happens about twice per week all year round.
 
 #### Columns
 
